@@ -1,3 +1,5 @@
+12/10/2026
+
 # Shiny, Let's Be Bad Guys: Exploiting and Mitigating the Top 10 Web App Vulnerabilities
 
 The Internet is a dangerous place, filled with evildoers out to attack your code
